@@ -1,7 +1,7 @@
 # Pavel Razboynikov. [Portfolio](https://mansiper.github.io/Portfolio/)
 ### Software engineer.
 
-Senior Backend Engineer with 17+ years of experience, including 9+ years in C#/.NET and 3+ years in Go. Specialized in backend systems design, legacy modernization, and microservices architecture. Proven ability to enter complex, under-documented codebases and ship meaningful improvements fast.
+I'm a Senior Backend Engineer with 18+ years of experience, including 10+ years in C#/.NET and 3+ years in Go. Specialized in backend systems design, legacy modernization, and microservices architecture. Proven ability to enter complex, under-documented codebases and ship meaningful improvements fast.  
 Built production-grade systems across fintech, real estate, construction, and industrial automation. Capable of operating as both a hands-on engineer and a technical lead — designing architecture, mentoring, managing client communication, and driving delivery end-to-end.
 
 [GitHub](https://github.com/mansiper)  
@@ -53,9 +53,9 @@ I also have a copy of this website developed using Go, React.js with TypeScript,
 
 ### CodeShot (https://github.com/Mansiper/CodeShot)
 
-An open-source service that turns a code or a plain text into a beautiful screenshot using more than 15 parameters.
+An open-source service that turns a code, a plain text or markdown into a beautiful screenshot using dozens of parameters. It has a Node.js API version to create a screenshot by a curl command.
 
-*HTML, CSS, JavaScript*
+*HTML, CSS, JavaScript, GitHub Copilot*
 
 ### Shopping List (https://t.me/SmartShoppingListBot)
 
@@ -75,5 +75,9 @@ Users can interact with it via text or voice messages and choose from 10 differe
 
 A .NET library designed to simplify configuration management.  
 Developers can use it to easily convert command-line arguments into configuration settings.
+
+[![NuGet Version](https://img.shields.io/nuget/v/Mansiper.ArgsToConfig)](https://www.nuget.org/packages/Mansiper.ArgsToConfig)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/Mansiper.ArgsToConfig)](https://www.nuget.org/packages/Mansiper.ArgsToConfig)
+[![License](https://img.shields.io/github/license/Mansiper/ArgsToConfig.svg)](LICENSE)
 
 *C#, .NET*
