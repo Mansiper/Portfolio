@@ -21,6 +21,7 @@ English (B2), Spanish (B1), Russian (native)
 C#, Go, JavaScript, TypeScript,  
 .NET Core, Blazor, React.js,  
 EF, Dapper,  
+Claude Code, GitHub Copilot,  
 REST API, gRPC, CQRS, JWT,  
 MSSQL, PostgreSQL, MySQL, MariaDB, MongoDB, Kafka, Redis, RabbitMQ,  
 NUnit, xUnit, Unit Testing, Integration Testing, Benchmarks,  
@@ -79,5 +80,15 @@ Developers can use it to easily convert command-line arguments into configuratio
 [![NuGet Version](https://img.shields.io/nuget/v/Mansiper.ArgsToConfig)](https://www.nuget.org/packages/Mansiper.ArgsToConfig)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/Mansiper.ArgsToConfig)](https://www.nuget.org/packages/Mansiper.ArgsToConfig)
 [![License](https://img.shields.io/github/license/Mansiper/ArgsToConfig.svg)](LICENSE)
+
+*C#, .NET*
+
+### AutoIssue (https://github.com/Mansiper/AutoIssue)
+
+Automatically creates and manages GitHub issues based on feedback from your application.
+
+[![NuGet Version](https://img.shields.io/nuget/v/Mansiper.AutoIssue)](https://www.nuget.org/packages/Mansiper.AutoIssue)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/Mansiper.AutoIssue)](https://www.nuget.org/packages/Mansiper.AutoIssue)
+[![License](https://img.shields.io/github/license/Mansiper/AutoIssue.svg)](LICENSE)
 
 *C#, .NET*
