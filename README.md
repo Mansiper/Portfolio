@@ -30,6 +30,9 @@ Telegram API, OpenAI API,
 Git, Jira, GitLab,  
 Raspberry Pi, CoDeSys, PLC, Asterisk  
 
+### My articles
+https://habr.com/en/users/ProgerMan/articles/
+
 ## Projects
 
 ### I Wanna Dance (https://iwd.today)
