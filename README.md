@@ -92,3 +92,11 @@ Automatically creates and manages GitHub issues based on feedback from your appl
 [![License](https://img.shields.io/github/license/Mansiper/AutoIssue.svg)](LICENSE)
 
 *C#, .NET*
+
+### ChromYa (https://github.com/Mansiper/ChromYa)
+
+A Chrome extension that enhances your browsing experience by providing additional features and customization options making it more convenient and personalized for users.  
+It provides: mouse gestures, auto picture-in-picture, a quick-links new tab, read-aloud, on-device translation and an EPUB/FB2 book reader.  
+Not published on the Chrome Web Store because it's a multiple purpose extension. Install manually from the repository.
+
+*JavaScript, HTML, CSS, Chrome Extension API*
