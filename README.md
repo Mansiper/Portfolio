@@ -61,6 +61,14 @@ An open-source service that turns a code, a plain text or markdown into a beauti
 
 *HTML, CSS, JavaScript, GitHub Copilot*
 
+### Signiff (https://github.com/mansiper/Signiff)
+
+A desktop inbox for reviewing the work of AI coding agents.
+An agent finishes a task and publishes a review through MCP: the diff, the task and the reason behind each change.
+You read it in Signiff, then merge it, revert it or send it back with comments. Signiff is made for developers who let agents write the code and still want to read it. The code is read-only here: you comment and decide, the agent edits.
+
+*Rust, Svelte, Tauri*
+
 ### Shopping List (https://t.me/SmartShoppingListBot)
 
 It's a Telegram bot designed to manage shopping lists using AI.  
